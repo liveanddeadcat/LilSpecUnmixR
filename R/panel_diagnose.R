@@ -88,7 +88,7 @@ panel_diagnose <- function(M, plot=TRUE, panel_size){
     ggsave(filename="./plots/cos_similarity.png", width = 10, height = 10, units = c("cm"))
 
     # plotting of VIF
-    vif_df <- data.frame(name = names(vif_hybrid), value = vif_hybrid)
+    vif_df <- data.frame(name = names(vif), value = vif)
     ggplot(vif_df, aes(name, value)) +
       geom_col(fill = "darkgrey", colour = "black") +
       expand_limits(y = max(vif_df$value) * 1.1)+
