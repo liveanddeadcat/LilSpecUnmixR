@@ -4,16 +4,18 @@
 \alias{panel_diagnose}
 \title{Build and visualise a few pre-unmixing diagnostics}
 \usage{
-panel_diagnose(M, plot = TRUE)
+panel_diagnose(M, plot = TRUE, panel_size)
 }
 \arguments{
 \item{M}{Matrix, the spectral signature matrix}
 
 \item{plot}{Logical. Default TRUE. Whether plots should be generated.}
+
+\item{panel_size}{Numerical. A number of how many markers in your panel.}
 }
 \value{
 return the covariance matrix, cosine similarity matrix, and condition number
 }
 \description{
-Take the spectral signature matrix, preview covariance matrix, cosine similarity matrix, and the condition number.
+Take the spectral signature matrix, view the cosine similarity matrix, variance inflation factor, condition number, effective rank \%, and information efficiency.
 }

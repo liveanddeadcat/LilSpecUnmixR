@@ -26,7 +26,8 @@ Imports:
     pheatmap,
     proxy,
     reshape2,
-    scales
+    scales,
+    tilting
 Suggests:
     purrr,
     BiocManager,

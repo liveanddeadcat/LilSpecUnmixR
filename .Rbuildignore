@@ -1,3 +1,6 @@
 ^LilSpecUnmixR\.Rproj$
 ^\.Rproj\.user$
 ^LICENSE\.md$
+^test$
+^.RData
+^.Rhistory

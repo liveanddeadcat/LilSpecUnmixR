@@ -12,6 +12,7 @@
 #' @returns return a data.frame of channels, normalised signatures, marker names
 #' @export
 load_reference <- function(ref_dir, af=TRUE, af_dir, dir_name_replace = NULL, change_order=FALSE, custom_order=FALSE, channel_order=NULL){
+
   files <- dir(ref_dir, pattern = "fcs$", full.names=T)
   as.matrix(files)
   # read in fcs files

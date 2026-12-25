@@ -14,4 +14,5 @@
 #' @importFrom stats cor
 #' @importFrom proxy simil
 #' @importFrom reshape2 melt
+#' @import tilting
 NULL
